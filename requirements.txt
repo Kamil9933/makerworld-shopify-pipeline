@@ -1,0 +1,5 @@
+requests
+playwright
+
+# Optional. The scrapers run without it, but use it if present.
+playwright-stealth
